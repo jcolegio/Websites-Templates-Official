@@ -1,174 +1,185 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Menu — Ash &amp; Vine</title>
-<meta name="description" content="Full menu for Ash & Vine wood-fired bistro: starters, wood-fired mains, sides, and dessert.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — Ember & Salt</title>
+  <meta name="description" content="Starters, mains, dolci, and drinks at Ember & Salt, a wood-fired coastal-Italian kitchen.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<header class="site-header">
-  <nav class="wrap nav">
-    <a href="index.html" class="logo">ASH <span class="amp">&amp;</span> VINE</a>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="menu.html">Menu</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-    <div class="nav-cta">
-      <a href="contact.html" class="btn solid"><span class="long">Reserve a</span> Table</a>
-      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">Ember <span>&</span> Salt</a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </label>
+
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html" aria-current="page">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-ember">Reserve a table</a>
+      </nav>
     </div>
-  </nav>
-</header>
+  </header>
 
-<div class="page-header">
-  <div class="wrap">
-    <p class="eyebrow">Updated weekly</p>
-    <h1>The Menu</h1>
-    <p>Short, seasonal, and built around the oven. Ask your server what came off the fire today.</p>
-  </div>
-</div>
+  <main>
 
-<main class="section tight">
-  <div class="wrap">
-
-    <div class="menu-tabs" role="tablist" aria-label="Menu categories">
-      <button class="menu-tab active" data-target="cat-starters" role="tab" aria-selected="true">Starters</button>
-      <button class="menu-tab" data-target="cat-firemains" role="tab" aria-selected="false">Wood-Fired</button>
-      <button class="menu-tab" data-target="cat-sides" role="tab" aria-selected="false">Sides</button>
-      <button class="menu-tab" data-target="cat-drinks" role="tab" aria-selected="false">Drinks</button>
-      <button class="menu-tab" data-target="cat-dessert" role="tab" aria-selected="false">Dessert</button>
-    </div>
-
-    <div class="menu-category active" id="cat-starters">
-      <div class="menu-list">
-        <div class="menu-row">
-          <div class="menu-row-name"><h3>Charred Octopus</h3><span class="tag">GF</span></div>
-          <span class="menu-row-price">$21</span>
-          <p class="menu-row-desc">Smoked chickpea purée, calabrian chili, preserved lemon.</p>
-        </div>
-        <div class="menu-row">
-          <div class="menu-row-name"><h3>Blistered Shishitos</h3><span class="tag">GF</span><span class="tag">VG</span></div>
-          <span class="menu-row-price">$12</span>
-          <p class="menu-row-desc">Charred lime, flaky salt, sesame.</p>
-        </div>
-        <div class="menu-row">
-          <div class="menu-row-name"><h3>Hearth Bread &amp; Cultured Butter</h3></div>
-          <span class="menu-row-price">$9</span>
-          <p class="menu-row-desc">Baked to order, smoked sea salt.</p>
-        </div>
-        <div class="menu-row">
-          <div class="menu-row-name"><h3>Beef Tartare</h3></div>
-          <span class="menu-row-price">$19</span>
-          <p class="menu-row-desc">Charred onion, egg yolk, rye crisp.</p>
-        </div>
+    <section class="menu-hero">
+      <div class="container">
+        <span class="eyebrow" style="justify-content:center;">Tonight's board</span>
+        <h1>Menu</h1>
+        <svg class="ember-mark on-dark" viewBox="0 0 92 14" aria-hidden="true">
+          <path d="M2 10c6-8 10 6 16-2s10 6 16-2 10 6 16-2 10 6 16-2" />
+        </svg>
       </div>
-    </div>
+    </section>
 
-    <div class="menu-category" id="cat-firemains">
-      <div class="menu-list">
-        <div class="menu-row">
-          <div class="menu-row-name"><h3>Whole Branzino</h3><span class="tag">GF</span><span class="tag">Shareable</span></div>
-          <span class="menu-row-price">$34</span>
-          <p class="menu-row-desc">Salsa verde, fennel ash, grilled lemon. Serves two.</p>
+    <section class="section">
+      <div class="container">
+
+        <!-- Pure-CSS tabs: radio inputs + labels, no JavaScript needed -->
+        <input type="radio" name="menu-tab" id="tab-starters" checked>
+        <input type="radio" name="menu-tab" id="tab-mains">
+        <input type="radio" name="menu-tab" id="tab-dolci">
+        <input type="radio" name="menu-tab" id="tab-drinks">
+
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <label for="tab-starters">Starters</label>
+          <label for="tab-mains">Mains</label>
+          <label for="tab-dolci">Dolci</label>
+          <label for="tab-drinks">Drinks</label>
         </div>
-        <div class="menu-row">
-          <div class="menu-row-name"><h3>Ember Ribeye</h3><span class="tag">GF</span></div>
-          <span class="menu-row-price">$46</span>
-          <p class="menu-row-desc">Bone-in, bordelaise, charred scallion salsa verde.</p>
+
+        <div class="menu-panels">
+
+          <div class="menu-panel" id="panel-starters">
+            <ul class="menu-list">
+              <li class="menu-item">
+                <span class="name">Charred octopus</span>
+                <span class="price">$21</span>
+                <span class="desc">White beans, salsa verde, Calabrian chile oil.</span>
+              </li>
+              <li class="menu-item">
+                <span class="name">Hearth flatbread</span>
+                <span class="price">$17</span>
+                <span class="desc">Whipped ricotta, blistered tomato, oregano.</span>
+              </li>
+              <li class="menu-item">
+                <span class="name">Grilled little gem</span>
+                <span class="price">$14</span>
+                <span class="desc">Anchovy dressing, pecorino, torn croutons.</span>
+              </li>
+              <li class="menu-item">
+                <span class="name">Oak-roasted mussels</span>
+                <span class="price">$18</span>
+                <span class="desc">Fennel, saffron, grilled bread for the broth.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu-panel" id="panel-mains">
+            <ul class="menu-list">
+              <li class="menu-item">
+                <span class="name">Whole branzino</span>
+                <span class="price">$34</span>
+                <span class="desc">Lemon, fennel, coastal herbs, finished tableside.</span>
+              </li>
+              <li class="menu-item">
+                <span class="name">Bone-in ribeye</span>
+                <span class="price">$46</span>
+                <span class="desc">Salsa rustica, hearth potatoes, charred scallion.</span>
+              </li>
+              <li class="menu-item">
+                <span class="name">Squid ink cavatelli</span>
+                <span class="price">$27</span>
+                <span class="desc">Rock shrimp, garlic, chile, bottarga.</span>
+              </li>
+              <li class="menu-item">
+                <span class="name">Half roast chicken</span>
+                <span class="price">$29</span>
+                <span class="desc">Under a brick, salsa verde, pan drippings.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu-panel" id="panel-dolci">
+            <ul class="menu-list">
+              <li class="menu-item">
+                <span class="name">Olive oil cake</span>
+                <span class="price">$11</span>
+                <span class="desc">Citrus glaze, crème fraîche.</span>
+              </li>
+              <li class="menu-item">
+                <span class="name">Hearth-toasted panettone</span>
+                <span class="price">$12</span>
+                <span class="desc">Vanilla mascarpone, warm honey.</span>
+              </li>
+              <li class="menu-item">
+                <span class="name">Affogato</span>
+                <span class="price">$9</span>
+                <span class="desc">Fior di latte gelato, espresso, cocoa nib.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu-panel" id="panel-drinks">
+            <ul class="menu-list">
+              <li class="menu-item">
+                <span class="name">Negroni</span>
+                <span class="price">$15</span>
+                <span class="desc">Barrel-rested, orange oil.</span>
+              </li>
+              <li class="menu-item">
+                <span class="name">House red blend</span>
+                <span class="price">$13 / glass</span>
+                <span class="desc">Central Coast, changes with the season.</span>
+              </li>
+              <li class="menu-item">
+                <span class="name">Amaro spritz</span>
+                <span class="price">$14</span>
+                <span class="desc">Bitter, bright, built to open the appetite.</span>
+              </li>
+              <li class="menu-item">
+                <span class="name">Sparkling water</span>
+                <span class="price">$5</span>
+                <span class="desc">Citrus peel, bottomless.</span>
+              </li>
+            </ul>
+          </div>
+
         </div>
-        <div class="menu-row">
-          <div class="menu-row-name"><h3>Half Chicken</h3><span class="tag">GF</span></div>
-          <span class="menu-row-price">$27</span>
-          <p class="menu-row-desc">Dry-brined, pan drippings, roasted garlic jus.</p>
-        </div>
-        <div class="menu-row">
-          <div class="menu-row-name"><h3>Charred Cauliflower Steak</h3><span class="tag">GF</span><span class="tag">VG</span></div>
-          <span class="menu-row-price">$22</span>
-          <p class="menu-row-desc">Whipped tahini, pomegranate, herb oil.</p>
-        </div>
+
+        <p class="menu-note">Menu changes weekly with the market. Please tell your server about any allergies — most dishes can be adapted.</p>
       </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; 2026 Ember & Salt. All rights reserved.</span>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
     </div>
+  </footer>
 
-    <div class="menu-category" id="cat-sides">
-      <div class="menu-list">
-        <div class="menu-row">
-          <div class="menu-row-name"><h3>Fire-Roasted Potatoes</h3><span class="tag">GF</span><span class="tag">VG</span></div>
-          <span class="menu-row-price">$9</span>
-          <p class="menu-row-desc">Rosemary, garlic confit.</p>
-        </div>
-        <div class="menu-row">
-          <div class="menu-row-name"><h3>Charred Broccolini</h3><span class="tag">GF</span><span class="tag">VG</span></div>
-          <span class="menu-row-price">$11</span>
-          <p class="menu-row-desc">Chili crisp, pecorino.</p>
-        </div>
-        <div class="menu-row">
-          <div class="menu-row-name"><h3>Ash-Baked Beans</h3><span class="tag">GF</span></div>
-          <span class="menu-row-price">$8</span>
-          <p class="menu-row-desc">Smoked bacon, brown butter breadcrumb.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="menu-category" id="cat-drinks">
-      <div class="menu-list">
-        <div class="menu-row">
-          <div class="menu-row-name"><h3>House Red, Glass</h3></div>
-          <span class="menu-row-price">$13</span>
-          <p class="menu-row-desc">Rotating natural red — ask your server.</p>
-        </div>
-        <div class="menu-row">
-          <div class="menu-row-name"><h3>House White, Glass</h3></div>
-          <span class="menu-row-price">$13</span>
-          <p class="menu-row-desc">Rotating natural white — ask your server.</p>
-        </div>
-        <div class="menu-row">
-          <div class="menu-row-name"><h3>Smoked Old Fashioned</h3></div>
-          <span class="menu-row-price">$16</span>
-          <p class="menu-row-desc">Bourbon, applewood smoke, orange oil.</p>
-        </div>
-        <div class="menu-row">
-          <div class="menu-row-name"><h3>Draft Pilsner</h3></div>
-          <span class="menu-row-price">$8</span>
-          <p class="menu-row-desc">Local brewery, rotating tap.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="menu-category" id="cat-dessert">
-      <div class="menu-list">
-        <div class="menu-row">
-          <div class="menu-row-name"><h3>Ember-Roasted Banana</h3><span class="tag">GF</span></div>
-          <span class="menu-row-price">$11</span>
-          <p class="menu-row-desc">Brown butter caramel, toasted hazelnut.</p>
-        </div>
-        <div class="menu-row">
-          <div class="menu-row-name"><h3>Olive Oil Cake</h3></div>
-          <span class="menu-row-price">$10</span>
-          <p class="menu-row-desc">Whipped mascarpone, citrus.</p>
-        </div>
-      </div>
-    </div>
-
-    <p class="menu-note">GF = gluten free · VG = vegan. Please tell your server about any allergies — our kitchen handles nuts, shellfish, and dairy.</p>
-  </div>
-</main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-bottom">
-      <span>© 2026 Ash &amp; Vine. All rights reserved.</span>
-      <span>412 Kiln Street · Riverside District</span>
-    </div>
-  </div>
-</footer>
-
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>

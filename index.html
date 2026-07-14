@@ -1,193 +1,146 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ash &amp; Vine — Wood-Fired Bistro</title>
-<meta name="description" content="Ash & Vine is a wood-fired neighborhood bistro serving shareable plates and natural wine.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ember & Salt — Wood-Fired Coastal Kitchen</title>
+  <meta name="description" content="Ember & Salt is a wood-fired coastal-Italian kitchen. See our story, menu, hours, and how to reach us.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<header class="site-header">
-  <nav class="wrap nav">
-    <a href="index.html" class="logo">ASH <span class="amp">&amp;</span> VINE</a>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="menu.html">Menu</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-    <div class="nav-cta">
-      <a href="contact.html" class="btn solid"><span class="long">Reserve a</span> Table</a>
-      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
-    </div>
-  </nav>
-</header>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">Ember <span>&</span> Salt</a>
 
-<div class="ticker" aria-hidden="true">
-  <div class="ticker-track">
-    <span>Wood-fired daily from 5pm</span>
-    <span>Natural wine list, 40+ bottles</span>
-    <span>Sunday supper, family style</span>
-    <span>Patio open year-round</span>
-  </div>
-</div>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </label>
 
-<main>
-
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <p class="eyebrow">Neighborhood bistro · Est. 2018</p>
-        <h1>Fire does<br>the <em>talking.</em></h1>
-        <p class="hero-lede">Shareable plates, a low hum of conversation, and a wood-fired oven that never really turns off. No pretense — just good heat and better company.</p>
-        <div class="hero-actions">
-          <a href="menu.html" class="btn solid">View the menu</a>
-          <a href="contact.html" class="btn ghost">Reserve a table</a>
-        </div>
-      </div>
-      <div class="hero-aside">
-        <div>
-          <div class="stat-num">620°</div>
-          <div class="stat-label">Oven, at rest</div>
-        </div>
-        <div>
-          <div class="stat-num">40+</div>
-          <div class="stat-label">Natural wines by the glass</div>
-        </div>
-        <div>
-          <div class="stat-num">7 nights</div>
-          <div class="stat-label">Open, dinner only</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section dark" data-reveal>
-    <div class="wrap split">
-      <div class="art flame"><span class="art-tag">The Dining Room</span></div>
-      <div>
-        <p class="eyebrow">What we're about</p>
-        <h2>Cooked over fire, served without ceremony</h2>
-        <p class="body-lg">Every dish that leaves our kitchen has touched an open flame — the bread, the vegetables, the whole fish. We keep the menu short so we can keep the fire honest.</p>
-        <p>Ash &amp; Vine seats 48 inside and 20 more on the patio. Come for a quick bite at the bar, or settle in and let the courses find their own pace.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section lift" data-reveal>
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow">On the menu tonight</p>
-          <h2>A few favorites</h2>
-        </div>
-        <a href="menu.html" class="btn ghost">See full menu</a>
-      </div>
-      <div class="dish-grid">
-        <article class="dish-card">
-          <div class="art"><span class="art-tag">Starter</span></div>
-          <div class="dish-top">
-            <span class="dish-name">Charred Octopus</span>
-            <span class="dish-price">$21</span>
-          </div>
-          <p class="dish-desc">Smoked chickpea purée, calabrian chili, preserved lemon.</p>
-          <div class="dish-tags"><span class="tag">GF</span></div>
-        </article>
-        <article class="dish-card">
-          <div class="art flame"><span class="art-tag">Wood-Fired</span></div>
-          <div class="dish-top">
-            <span class="dish-name">Whole Branzino</span>
-            <span class="dish-price">$34</span>
-          </div>
-          <p class="dish-desc">Salsa verde, fennel ash, grilled lemon. Serves two.</p>
-          <div class="dish-tags"><span class="tag">GF</span><span class="tag">Shareable</span></div>
-        </article>
-        <article class="dish-card">
-          <div class="art"><span class="art-tag">Mains</span></div>
-          <div class="dish-top">
-            <span class="dish-name">Ember Ribeye</span>
-            <span class="dish-price">$46</span>
-          </div>
-          <p class="dish-desc">Bone-in, bordelaise, charred scallion salsa verde.</p>
-          <div class="dish-tags"><span class="tag">GF</span></div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="strip" data-reveal>
-    <div class="wrap strip-grid">
-      <div class="strip-item">
-        <p class="eyebrow">Hours</p>
-        <h3>Dinner nightly</h3>
-        <p>Sun–Thu 5–10pm<br>Fri–Sat 5–11pm</p>
-      </div>
-      <div class="strip-item">
-        <p class="eyebrow">Location</p>
-        <h3>412 Kiln Street</h3>
-        <p>Riverside District<br>Street parking after 6pm</p>
-      </div>
-      <div class="strip-item">
-        <p class="eyebrow">Reservations</p>
-        <h3>Walk-ins welcome</h3>
-        <p>Parties of 6+ please book ahead</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section dark" data-reveal>
-    <div class="wrap quote">
-      <blockquote>"The kind of place you mean to visit once and end up in every other week."</blockquote>
-      <cite>— Riverside Weekly</cite>
-    </div>
-  </section>
-
-</main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <a href="index.html" class="logo">ASH <span class="amp">&amp;</span> VINE</a>
-        <p class="footer-tagline">A wood-fired bistro on Kiln Street. Dinner, seven nights a week.</p>
-      </div>
-      <div>
-        <h4>Explore</h4>
+      <nav class="main-nav" aria-label="Primary">
         <ul>
-          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html" aria-current="page">Home</a></li>
           <li><a href="menu.html">Menu</a></li>
-          <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
-      </div>
-      <div>
-        <h4>Follow</h4>
-        <ul>
-          <li><a href="#">Instagram</a></li>
-          <li><a href="#">Facebook</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Stay in the loop</h4>
-        <p class="footer-tagline">Specials, wine dinners, and the occasional fire-related emergency.</p>
-        <form class="newsletter" onsubmit="event.preventDefault(); this.reset(); alert('Thanks — you\'re on the list.');">
-          <label for="newsletter-email" class="sr-only" style="position:absolute;left:-9999px;">Email</label>
-          <input id="newsletter-email" type="email" placeholder="you@email.com" required>
-          <button type="submit">Join</button>
-        </form>
-      </div>
+        <a href="contact.html" class="btn btn-ember">Reserve a table</a>
+      </nav>
     </div>
-    <div class="footer-bottom">
-      <span>© 2026 Ash &amp; Vine. All rights reserved.</span>
-      <span>412 Kiln Street · Riverside District</span>
-    </div>
-  </div>
-</footer>
+  </header>
 
-<script src="script.js"></script>
+  <main>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-copy">
+          <span class="eyebrow">Wood-fired, coastal-Italian</span>
+          <h1>Fire does most of the cooking. We just stay out of its way.</h1>
+          <svg class="ember-mark" viewBox="0 0 92 14" aria-hidden="true">
+            <path d="M2 10c6-8 10 6 16-2s10 6 16-2 10 6 16-2 10 6 16-2 10 6 16-2" />
+          </svg>
+          <p class="lede">A neighborhood kitchen built around one oak-fired hearth, a short seasonal menu, and tables meant to be lingered at. Open Tuesday through Sunday.</p>
+          <div class="hero-actions">
+            <a href="contact.html" class="btn btn-ember">Reserve a table</a>
+            <a href="menu.html" class="btn btn-outline on-dark">View the menu</a>
+          </div>
+        </div>
+        <div class="hero-art" role="img" aria-label="Placeholder for a photo of the wood-fired hearth or a signature dish">
+          <span class="plate-label">Replace this block with a photo of the hearth or tonight's dish</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature strip -->
+    <section class="strip">
+      <div class="container">
+        <div class="strip-item">
+          <h3>One hearth, one menu</h3>
+          <p>Everything that leaves the kitchen passes over oak coals — bread, fish, vegetables, even dessert.</p>
+        </div>
+        <div class="strip-item">
+          <h3>Seasonal, not seasonal-ish</h3>
+          <p>The menu changes with what the coast and the market give us that week, not on a fixed schedule.</p>
+        </div>
+        <div class="strip-item">
+          <h3>Built for lingering</h3>
+          <p>No table turns. Once it's yours for the evening, it's yours — pull up a chair and stay a while.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured dishes -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">From tonight's board</span>
+          <h2>A few things worth coming in for</h2>
+        </div>
+        <div class="dish-grid">
+          <article class="dish-card">
+            <div class="dish-swatch" style="--swatch-a:#c6763b; --swatch-b:#3a2015;"></div>
+            <h3>Charred octopus <span class="price">$21</span></h3>
+            <p>White beans, salsa verde, Calabrian chile oil.</p>
+          </article>
+          <article class="dish-card">
+            <div class="dish-swatch" style="--swatch-a:#8a9a6b; --swatch-b:#1b2b22;"></div>
+            <h3>Hearth flatbread <span class="price">$17</span></h3>
+            <p>Whipped ricotta, blistered tomato, oregano, oak-fired crust.</p>
+          </article>
+          <article class="dish-card">
+            <div class="dish-swatch" style="--swatch-a:#6e2b3a; --swatch-b:#241318;"></div>
+            <h3>Whole branzino <span class="price">$34</span></h3>
+            <p>Lemon, fennel, coastal herbs, finished tableside.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hours / location -->
+    <section class="info-strip">
+      <div class="container">
+        <div>
+          <h3>Hours</h3>
+          <ul class="hours-list">
+            <li><span>Tue – Thu</span><span>5:00 – 10:00 pm</span></li>
+            <li><span>Fri – Sat</span><span>5:00 – 11:00 pm</span></li>
+            <li><span>Sunday</span><span>4:00 – 9:00 pm</span></li>
+            <li><span>Monday</span><span>Closed</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Find us</h3>
+          <p>412 Harbor Row<br>Port Alden, CA 94128</p>
+        </div>
+        <div>
+          <h3>Reach us</h3>
+          <p>(555) 019-3820<br>hello@emberandsalt.com</p>
+          <a href="contact.html" class="btn btn-outline on-dark">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; 2026 Ember & Salt. All rights reserved.</span>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
